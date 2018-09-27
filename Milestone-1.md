@@ -1,8 +1,6 @@
 # M1: Project Focus, pg 125
 
-## Platform: 
-GitHub
-https://dxf7606.github.io/HCIN-620_RIT-Mobile-App
+
 
 ***
 
