@@ -30,14 +30,14 @@ Legend of Users:
 ### [What They (The Personas) Use Their Phone For](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Phone_Use.png)
 ![](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Phone_Use.png)
 
-## [(Persona) Perception of Available Relevant Information](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Perception_Relevant_Info.png)
+### [(Persona) Perception Of Available Relevant Information](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Perception_Relevant_Info.png)
 ![](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Perception_Relevant_Info.png)
 
-## [(Expectations of) External Consistency With Other Apps](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Expecations_Consistency.png)
+### [(Expectations Of) External Consistency With Other Apps](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Expecations_Consistency.png)
 ![](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Expecations_Consistency.png)
 
-## [(Persona) Familiarity With Other Applications](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Application_Familiarity.png)
+### [(Persona) Familiarity With Other Applications](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Application_Familiarity.png)
 ![](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Application_Familiarity.png)
 
-## [(Persona) Knowledge Of RIT And (The RIT) Website](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/RIT_Knowledge.png)
+### [(Persona) Knowledge Of RIT And (The RIT) Website](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/RIT_Knowledge.png)
 ![](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/RIT_Knowledge.png)
