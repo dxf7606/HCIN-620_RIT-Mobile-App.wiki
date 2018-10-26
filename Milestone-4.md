@@ -1,4 +1,4 @@
-# M5: Lo-Fi Prototype, pg 131
+# M4: Lo-Fi Prototype, pg 131
 
 ## Approach:
 Our process was very simple; we had a meeting to identify, categorize, and possibly rework the pages for the features which were the highest focus by our contextual inquiry participants. 
