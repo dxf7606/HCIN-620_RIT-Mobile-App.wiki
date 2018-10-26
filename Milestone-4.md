@@ -7,7 +7,7 @@ We each utilized modern UI conventions, such as dropdown menus and scrolling fee
 
 ## Home Screen & Login
 ### [Welcome Screen](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Welcome.png)
-This will be displayed upon opening the app, prior to selecting the user type & logging in
+This will be displayed upon opening the app, prior to selecting the user type & logging in.
 ![Welcome Screen](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Welcome.png)
 
 ### [User Role Selection](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Student_Or_Guest.jpg)
