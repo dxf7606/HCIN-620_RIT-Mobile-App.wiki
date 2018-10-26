@@ -289,7 +289,7 @@ This page displays athletic information through a series of horizontal scrolling
 
 ### [Events](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Events.jpg)
 This page displays RIT events, organized by ones occurring that day, bookmarked events, and the results of a search (our next iteration will move the search to the top of the page and apply given filtering to the rest of the page's event selections). It will not link to internal pages.
-[Events](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Events.jpg)
+![Events](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Events.jpg)
 
 ### [Photo Albums](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Photo_Albums.jpg)
 This page displays photos relating to RIT. It is comprised of series of category tabs the user can scroll through, a series of dropdown, horizontal scrolls for the photos belonging to the selected category, and terminating with a full album scroll. It will not link to internal pages.
