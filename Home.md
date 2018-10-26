@@ -163,6 +163,8 @@ Legend of Users:
 ### [(Persona) Knowledge Of RIT And (The RIT) Website](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/RIT_Knowledge.png)
 ![](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/RIT_Knowledge.png)
 
+***
+
 # [M4: Lo-Fi Prototype, pg 131](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/wiki/Milestone-4)
 
 ## Approach:
