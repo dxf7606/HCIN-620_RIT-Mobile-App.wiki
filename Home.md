@@ -225,9 +225,9 @@ This page displays specific financial information for the student; it links out 
 This page displays financial aid information, via expanding dropdowns to specific sections.
 ![Financial Aid](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Financial_Aid.JPG)
 
-### [Public Safety](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Public Safety.JPG)
+### [Public Safety](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Public%20Safety.JPG)
 This page displays contact information for the public safety office and features to reach out to the them, see their data, and general tips for staying safe.
-![Public Safety](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Public Safety.JPG)
+![Public Safety](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Public%20Safety.JPG)
 
 ## [Campus Travel](https://github.com/dxf7606/HCIN-620_RIT-Mobile-App/blob/master/Campus_Travel.PNG)
 When this icon is expanded in the home page, it will display the campus travel features, listed below.
